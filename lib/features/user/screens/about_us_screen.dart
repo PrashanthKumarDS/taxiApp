@@ -58,7 +58,8 @@ class AboutUsScreen extends StatelessWidget {
           _InfoTile(
             icon: Icons.support_agent,
             title: 'Support',
-            subtitle: 'Call us at +91 74063 29777',
+            subtitle: 'Call us at +91 77999 95587',
+            onTap: () => launchUrl(Uri.parse('tel:+917799995587')),
           ),
           const SizedBox(height: 16),
           Row(
@@ -115,16 +116,18 @@ class _InfoTile extends StatelessWidget {
   final IconData icon;
   final String title;
   final String subtitle;
+  final VoidCallback? onTap;
 
   const _InfoTile({
     required this.icon,
     required this.title,
     required this.subtitle,
+    this.onTap,
   });
 
   @override
   Widget build(BuildContext context) {
-    return Padding(
+    final tile = Padding(
       padding: const EdgeInsets.symmetric(vertical: 8),
       child: Row(
         children: [
@@ -148,15 +151,27 @@ class _InfoTile extends StatelessWidget {
                 Text(
                   subtitle,
                   style: TextStyle(
-                    color: AppTheme.accent.withValues(alpha: 0.5),
+                    color: onTap != null
+                        ? AppTheme.accent
+                        : AppTheme.accent.withValues(alpha: 0.5),
                     fontSize: 13,
+                    decoration:
+                        onTap != null ? TextDecoration.underline : null,
                   ),
                 ),
               ],
             ),
           ),
+          if (onTap != null)
+            Icon(Icons.call, color: AppTheme.accent, size: 20),
         ],
       ),
+    );
+    if (onTap == null) return tile;
+    return InkWell(
+      onTap: onTap,
+      borderRadius: BorderRadius.circular(12),
+      child: tile,
     );
   }
 }

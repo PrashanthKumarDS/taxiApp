@@ -6,7 +6,7 @@ import 'package:taxi_app/core/theme/app_theme.dart';
 import 'package:taxi_app/models/tour_package.dart';
 import 'package:taxi_app/shared/widgets/primary_button.dart';
 
-const _bookingPhone = '7829975777';
+const _bookingPhone = '7799995587';
 
 const _backgroundImage =
     'https://images.unsplash.com/photo-1642516864138-5fd999e09dfb?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8bXVydWRlc2h3YXJhfGVufDB8fDB8fHww';

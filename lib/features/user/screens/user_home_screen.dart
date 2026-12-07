@@ -1223,10 +1223,10 @@ void _openVehicleSheet(BuildContext context, {required bool manualMode}) {
                             ),
                           ),
                           const SizedBox(height: 10),
-                          Row(
+                          Column(
                             children: [
                               const Text(
-                                '📞 For Customized Trips or One Way Trips: ',
+                                '📞 For Customized Trips/One Way Trips: ',
                                 style: TextStyle(
                                   fontSize: 14,
                                   fontWeight: FontWeight.w600,
@@ -1234,11 +1234,11 @@ void _openVehicleSheet(BuildContext context, {required bool manualMode}) {
                               ),
                               InkWell(
                                 onTap: () => launchUrl(
-                                  Uri.parse('tel:7829975777'),
+                                  Uri.parse('tel:7799995587'),
                                   mode: LaunchMode.externalApplication,
                                 ),
                                 child: const Text(
-                                  '7829975777',
+                                  '7799995587',
                                   style: TextStyle(
                                     fontSize: 14,
                                     fontWeight: FontWeight.w600,

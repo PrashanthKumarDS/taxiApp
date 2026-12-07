@@ -119,7 +119,7 @@ class RideProvider extends ChangeNotifier {
     notifyListeners();
   }
 
-  static const _whatsappNumber = '917406329777';
+  static const _whatsappNumber = '917799995587';
 
   Future<void> _sendWhatsAppNotification(RideModel ride, String otp) async {
     final pickup = ride.pickup.address ?? '${ride.pickup.latitude}, ${ride.pickup.longitude}';
