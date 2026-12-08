@@ -12,3 +12,6 @@ app_id: 2c50878d-989f-4720-8880-ee905024f2fa
 # https://pub.dev/packages/shorebird_code_push
 # Uncomment the following line to disable automatic updates.
 # auto_update: false
+
+# Pin the Flutter version Shorebird builds with (matches local Flutter).
+flutter_version: 3.32.0
